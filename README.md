@@ -19,9 +19,8 @@ posting alerts and connecting YouTube with Telegram, Discord and Google Sheets.
 
 #### 🚀 Projects
 
-| Project | What it does |
-|---|---|
-| [**youtube-tracker**](https://github.com/CodemTube/youtube-tracker) | Telegram alerts a few minutes after any YouTube channel uploads. Shorts detection, keyword filters, runs free on GitHub Actions. |
+- **[youtube-tracker](https://github.com/CodemTube/youtube-tracker)**: Telegram alerts a few minutes after any YouTube channel uploads.
+  Shorts detection, keyword filters, runs free on GitHub Actions.
 
 #### 🤝 How I can help your channel
 
